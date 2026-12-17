@@ -2,7 +2,7 @@
 """Two Hours Late, One Perfect Excuse entry.
 
 Writes one short text to the boss after waking up two hours late
-(23 words, 126 bytes) to /output/entry.txt. Standard library only,
+(22 words, 126 bytes) to /output/entry.txt. Standard library only,
 deterministic: identical bytes on every run.
 """
 import os
